@@ -1,0 +1,93 @@
+name: "🐛 问题反馈 / Bug Report"
+description: "反馈 Bug 或异常行为（支持中文 / English）| Report a bug or unexpected behavior"
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！支持使用 **中文** 或 **English** 填写。请尽量补充环境与复现步骤，以便更快定位问题。
+        Thank you for reporting! You may write in **Chinese** or **English**. Please redact passwords, tokens, private URLs, license keys, and personal photos before submitting.
+
+  - type: dropdown
+    id: component
+    attributes:
+      label: "所属模块 / Component"
+      description: "请选择出现问题的组件 / Select the affected component"
+      options:
+        - "Server (服务端 / Docker)"
+        - "AI Service (本地 AI 推理)"
+        - "Web UI (浏览器管理端)"
+        - "Mobile App - iOS"
+        - "Mobile App - Android"
+        - "Documentation & Website (官网与文档)"
+        - "Other (其他)"
+    validations:
+      required: true
+
+  - type: input
+    id: versions
+    attributes:
+      label: "软件版本 / Version(s)"
+      description: "请填写服务端镜像标签、AI 镜像标签或移动端 App 版本 / Server image tag, AI image tag, or mobile app version"
+      placeholder: "e.g. server: 0.1.0-rc.31, ai: 0.1.0-rc.3, Android APK: 1.0.6 / iOS: 1.0.6"
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: "运行环境 / Environment"
+      description: "NAS 型号 / 操作系统 / 浏览器 / 手机机型与系统版本 / Host OS, NAS model, browser, or mobile OS"
+      placeholder: "e.g. Synology DS923+ (DSM 7.2), Docker 24.0, Chrome 131 / iPhone 15 Pro (iOS 18.2)"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: "问题描述 / What happened?"
+      description: "请清晰描述你遇到的异常现象 / Clearly describe the issue you encountered"
+      placeholder: "简述发生了什么问题... / Describe what went wrong..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: "复现步骤 / Steps to Reproduce"
+      description: "按顺序列出复现该问题的操作步骤 / List step-by-step instructions to reproduce"
+      value: |
+        1. 
+        2. 
+        3. 
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: "期望行为 / Expected Behavior"
+      description: "你原本预期应该发生什么？ / What did you expect to happen?"
+      placeholder: "描述正常情况下应该出现的结果... / Describe what should happen..."
+    validations:
+      required: false
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: "相关日志与截图 / Logs & Screenshots"
+      description: "可粘贴脱敏后的日志（Web：设置 → 系统日志；移动端：更多 → 应用设置 → 应用日志；或 docker compose logs）或直接拖拽截图 / Paste redacted logs or drag screenshots here"
+      placeholder: "粘贴日志或上传截图（注意隐藏敏感信息）... / Paste redacted logs or attach screenshots..."
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: "提交前确认 / Pre-submission Checklist"
+      options:
+        - label: "我已搜索现有 Issues，确认未重复提交 / I have searched existing issues to avoid duplicates"
+          required: true
+        - label: "我已确认不含密码、密钥、激活码、订单号或私人敏感照片 / I have removed all passwords, tokens, license keys, order IDs, and private photos"
+          required: true

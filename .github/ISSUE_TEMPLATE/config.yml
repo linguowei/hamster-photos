@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "📖 官方文档 / Documentation"
+    url: "https://hamsterphotos.com/zh/docs/introduction/overview"
+    about: "查看安装部署、初始化向导、移动端备份、反向代理与运维文档 / Read deployment, setup, mobile backup, and operations guides"
+  - name: "💡 常见问题 / FAQ"
+    url: "https://hamsterphotos.com/zh/docs/faq/overview"
+    about: "快速排查安装启动、扫描、硬件转码、授权连接与移动端常见问题 / Quick troubleshooting answers for common issues"
+  - name: "💳 账单、激活码与隐私支持 / Billing, License & Privacy Support"
+    url: "mailto:support@hamsterphotos.com"
+    about: "涉及订单、退款、发票、激活码找回或隐私问题请直接发邮件，勿在公开 Issue 填写订单号或激活码 / Email support for billing, key recovery, or privacy inquiries"

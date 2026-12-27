@@ -1,0 +1,50 @@
+name: "❓ 部署与使用咨询 / Deployment & Usage Help"
+description: "关于 Docker 部署、反向代理、硬件转码或使用配置的疑问 | Ask for help with deployment or configuration"
+title: "[Help]: "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        提交咨询前，建议先查阅 [官方文档](https://hamsterphotos.com/zh/docs/introduction/overview) 与 [常见问题 FAQ](https://hamsterphotos.com/zh/docs/faq/overview)。支持使用 **中文** 或 **English** 提问。
+        Before asking, please check the [Documentation](https://hamsterphotos.com/en/docs/introduction/overview) and [FAQ](https://hamsterphotos.com/en/docs/faq/overview). Questions are welcome in **Chinese** or **English**.
+
+  - type: dropdown
+    id: topic
+    attributes:
+      label: "咨询主题 / Topic"
+      options:
+        - "Docker Compose 部署 / Deployment"
+        - "反向代理与 HTTPS / Reverse Proxy & Remote Access"
+        - "Intel 核显视频硬件转码 / Hardware Transcoding"
+        - "图库扫描与文件监听 / Library Scanning & Watcher"
+        - "反地理编码 / Reverse Geocoding (GeoNames)"
+        - "移动端连接与自动备份 / Mobile App & Auto-Backup"
+        - "数据库备份与恢复 / Database Backup & Restore"
+        - "Other / 其他"
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: "环境信息 / Environment"
+      placeholder: "e.g. Unraid / Synology / Ubuntu 24.04, Docker Compose v2, Nginx / Cloudflare Tunnel"
+    validations:
+      required: false
+
+  - type: textarea
+    id: question
+    attributes:
+      label: "问题描述 / Your Question"
+      description: "请尽量具体描述你卡住的步骤或现象（注意隐藏真实令牌、密码和私密域名） / Describe where you are stuck (redact secrets and private domains)"
+    validations:
+      required: true
+
+  - type: textarea
+    id: tried
+    attributes:
+      label: "已尝试的排查步骤 / What Have You Tried?"
+      placeholder: "例如：已查看 docker compose logs，确认容器 healthy... / e.g. Checked container logs, verified volumes..."
+    validations:
+      required: false
